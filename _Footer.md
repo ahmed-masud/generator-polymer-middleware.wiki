@@ -1,0 +1,1 @@
+Copyright &copy; 2015 Ahmed Masud <ahmed.masud@trustifier.com>
